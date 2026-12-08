@@ -1,0 +1,35 @@
+{
+  "work_authorization": {
+    "US": true
+  },
+  "sponsorship_required": {
+    "US": false
+  },
+  "years_experience": {
+    "SQL": 4,
+    "Python": 2.5
+  },
+  "notice_days": 14,
+  "start_date": "2027-01-11",
+  "salary_expectation": {
+    "amount": 110000,
+    "currency": "USD",
+    "period": "year"
+  },
+  "willing_to_relocate": {
+    "US": false
+  },
+  "languages": {
+    "English": "Fluent"
+  },
+  "links": {
+    "portfolio": "https://example.com/analyst-portfolio"
+  },
+  "resume": {
+    "filename": "Example_Analyst_Resume.pdf",
+    "size_bytes": 290000
+  },
+  "email": "analyst@example.com",
+  "headline": "Data analyst focused on product reporting",
+  "location": "New York, NY"
+}

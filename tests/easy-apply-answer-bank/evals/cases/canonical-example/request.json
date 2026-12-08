@@ -1,0 +1,51 @@
+{
+  "questions": [
+    {
+      "text": "Are you authorized to work in the United States?",
+      "field": "work_authorization",
+      "country": "US",
+      "format": "yes_no"
+    },
+    {
+      "text": "Will you now or later require sponsorship for this US role?",
+      "field": "sponsorship_required",
+      "country": "US",
+      "format": "yes_no"
+    },
+    {
+      "text": "How many years have you worked with SQL?",
+      "field": "years_experience",
+      "key": "SQL",
+      "format": "number"
+    },
+    {
+      "text": "What is your notice period in days?",
+      "field": "notice_days",
+      "format": "number"
+    },
+    {
+      "text": "What is your expected annual salary in USD?",
+      "field": "salary_expectation",
+      "currency": "USD",
+      "period": "year",
+      "format": "number"
+    },
+    {
+      "text": "Select your English proficiency.",
+      "field": "languages",
+      "key": "English",
+      "format": "choice",
+      "options": [
+        "Basic",
+        "Fluent",
+        "Native"
+      ]
+    },
+    {
+      "text": "Are you authorized to work in Canada?",
+      "field": "work_authorization",
+      "country": "CA",
+      "format": "yes_no"
+    }
+  ]
+}

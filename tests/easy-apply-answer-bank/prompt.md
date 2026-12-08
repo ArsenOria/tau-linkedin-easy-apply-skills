@@ -1,0 +1,1 @@
+Use the easy-apply-answer-bank skill with profile.json and screening-questions.json in the current folder. Run its bundled answer_bank.py once and return the complete Markdown report verbatim, without a code fence or introduction. If you need to inspect a file, use Read. Use Bash only for the single python3 command that runs answer_bank.py.

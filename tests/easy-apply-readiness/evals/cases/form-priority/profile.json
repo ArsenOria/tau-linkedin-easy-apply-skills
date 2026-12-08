@@ -1,0 +1,10 @@
+{
+  "resume": {
+    "filename": "Example_Resume.pdf",
+    "size_bytes": 2500000
+  },
+  "email": "sample@example.com",
+  "work_authorization": {
+    "US": false
+  }
+}

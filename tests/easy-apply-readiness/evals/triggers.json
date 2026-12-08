@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Check if my LinkedIn Easy Apply form is ready",
+    "Audit the resume, email and phone fields in my Easy Apply checklist",
+    "Find the missing required items in my Easy Apply profile"
+  ],
+  "should_not_trigger": [
+    "Send my LinkedIn Easy Apply application",
+    "Find the link to the employer ATS",
+    "Rewrite my resume bullets"
+  ]
+}

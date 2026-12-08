@@ -1,0 +1,8 @@
+{
+  "script": "skills/easy-apply-readiness/scripts/check_readiness.py",
+  "args": [
+    "profile.json",
+    "request.json"
+  ],
+  "expected": "expected.md"
+}

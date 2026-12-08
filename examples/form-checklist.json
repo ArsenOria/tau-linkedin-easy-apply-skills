@@ -1,0 +1,4 @@
+{
+  "country": "US",
+  "required_fields": ["email", "phone", "work_authorization"]
+}

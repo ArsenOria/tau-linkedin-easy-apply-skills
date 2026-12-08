@@ -1,0 +1,16 @@
+{
+  "work_authorization": {
+    "US": true
+  },
+  "salary_expectation": {
+    "amount": 100000,
+    "currency": "USD",
+    "period": "year"
+  },
+  "willing_to_relocate": {
+    "US": false
+  },
+  "years_experience": {
+    "SQL": 2.5
+  }
+}

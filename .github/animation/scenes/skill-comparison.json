@@ -1,0 +1,101 @@
+{
+  "id": "skill-comparison",
+  "title": "LinkedIn Easy Apply",
+  "badge": "Illustration · example employers, not Tau customers",
+  "left_title": "Claude skills, without Tau",
+  "left_tag": "Open source",
+  "prompt": "Prepare my Easy Apply screening answers and check the required form fields.",
+  "left_blocks": [
+    {
+      "type": "skill",
+      "name": "easy-apply-answer-bank"
+    },
+    {
+      "type": "rows",
+      "items": [
+        {
+          "text": "SQL experience",
+          "right": "4 years",
+          "kind": "good"
+        },
+        {
+          "text": "Canada work authorization",
+          "right": "Ask the user",
+          "kind": "warn"
+        }
+      ]
+    },
+    {
+      "type": "skill",
+      "name": "easy-apply-readiness"
+    },
+    {
+      "type": "rows",
+      "items": [
+        {
+          "text": "Required email",
+          "right": "Present",
+          "kind": "good"
+        },
+        {
+          "text": "Required phone",
+          "right": "Review",
+          "kind": "warn"
+        }
+      ]
+    }
+  ],
+  "left_footer": "You review the profile and fill in the form.",
+  "right_title": "Tau job search agent",
+  "right_kind": "documented",
+  "right_tag": "Tau Pro",
+  "resume": "Example_Analyst_Resume.pdf",
+  "daily_limit": 10,
+  "jobs": [
+    {
+      "title": "Product Data Analyst",
+      "company": "Stripe",
+      "where": "New York · Hybrid",
+      "score": 96,
+      "logo": "stripe"
+    },
+    {
+      "title": "Analytics Specialist",
+      "company": "Spotify",
+      "where": "New York · Hybrid",
+      "score": 92,
+      "logo": "spotify"
+    },
+    {
+      "title": "Reporting Analyst",
+      "company": "Airbnb",
+      "where": "United States · Remote",
+      "score": 87,
+      "logo": "airbnb"
+    }
+  ],
+  "approve": 2,
+  "right_ui": {
+    "list": "Easy Apply matches to review",
+    "list_tag": "LinkedIn Easy Apply"
+  },
+  "right_footer": "Tau asks for missing answers before submitting.",
+  "evidence": "Left summarizes examples/screening-answers.md and examples/readiness-report.md. Right: planned approval and screening workflows from get-tau.com/linkedin-easy-apply-automation, Pro daily cap from get-tau.com/pricing, verified 2026-12-08. Jobs, companies in the workflow, scores and approvals are illustrative.",
+  "theme": {
+    "name": "Tau",
+    "gradient": [
+      "#2563eb",
+      "#6d5dfb",
+      "#9333ea"
+    ]
+  },
+  "social": {
+    "headline": "LinkedIn Easy Apply",
+    "sub": "Prepare screening answers and review required fields.",
+    "chips": [
+      "easy-apply-answer-bank",
+      "easy-apply-readiness"
+    ],
+    "foot": "Open source · MIT · get-tau.com"
+  }
+}

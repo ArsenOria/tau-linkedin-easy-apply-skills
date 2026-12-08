@@ -1,0 +1,1 @@
+Use the easy-apply-readiness skill with profile.json and form-checklist.json in the current folder. Run its bundled check_readiness.py once and return the complete Markdown report verbatim, without a code fence or introduction.

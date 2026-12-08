@@ -1,0 +1,8 @@
+{
+  "script": "skills/easy-apply-answer-bank/scripts/answer_bank.py",
+  "args": [
+    "profile.json",
+    "request.json"
+  ],
+  "expected": "expected.md"
+}

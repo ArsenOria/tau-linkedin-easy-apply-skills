@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Help me answer these LinkedIn Easy Apply screening questions",
+    "Build an Easy Apply answer bank from my confirmed profile",
+    "Check how to format my salary and work authorization answers"
+  ],
+  "should_not_trigger": [
+    "Find Easy Apply postings in my city",
+    "Draft a follow-up email for my application",
+    "Tailor my resume to this job description"
+  ]
+}

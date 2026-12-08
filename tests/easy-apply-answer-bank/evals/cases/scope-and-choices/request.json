@@ -1,0 +1,36 @@
+{
+  "questions": [
+    {
+      "text": "Do you need sponsorship in the US?",
+      "country": "US",
+      "field": "sponsorship_required",
+      "format": "yes_no"
+    },
+    {
+      "text": "Would you relocate within the US?",
+      "country": "US",
+      "field": "willing_to_relocate",
+      "format": "choice",
+      "options": [
+        "yes",
+        "no"
+      ]
+    },
+    {
+      "text": "Monthly salary in USD?",
+      "field": "salary_expectation",
+      "currency": "USD",
+      "period": "month",
+      "format": "number"
+    },
+    {
+      "text": "How many years with SQL?",
+      "field": "years_experience",
+      "key": "SQL",
+      "format": "number"
+    },
+    {
+      "text": "Are you authorized without sponsorship?"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "country": "US",
+  "required_fields": [
+    "resume",
+    "work_authorization",
+    "custom applicant declaration"
+  ]
+}
